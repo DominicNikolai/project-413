@@ -159,7 +159,6 @@ function createControls() {
   gui.add(params, 'loadMyImage').name('load image');
 
   const paramsFolder = gui.addFolder('shader params');
-  // paramsFolder.close();
 
   paramsFolder.add(params, 'blueish', 0, 0.8).onChange(updateUniforms);
   paramsFolder.add(params, 'scale', 5, 12).onChange(updateUniforms);
